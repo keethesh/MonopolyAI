@@ -34,7 +34,8 @@ uv run eval-tournament --games 10
 ## Colab
 
 - Colab notebook: [notebooks/monopoly_ai_colab.ipynb](C:/Users/keeth/PycharmProjects/MonopolyAIreborn/notebooks/monopoly_ai_colab.ipynb)
-- In Colab, clone the repo, run `uv sync --extra dev`, then use the included cells for tests, replay, tournament runs, and a short PPO smoke run.
+- Repository: `https://github.com/keethesh/MonopolyAI.git`
+- In Colab, switch to a GPU runtime first, clone the repo, run `uv sync --extra dev`, verify CUDA, then use the included cells for tests, replay, tournament runs, a short smoke run, and a longer GPU training run.
 
 ## Notes
 
