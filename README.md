@@ -31,6 +31,11 @@ uv run eval-tournament --games 10
 - `uv run eval-tournament --games 20`
 - `uv run replay-game --seed 7 --left value --right greedy`
 
+## Colab
+
+- Colab notebook: [notebooks/monopoly_ai_colab.ipynb](C:/Users/keeth/PycharmProjects/MonopolyAIreborn/notebooks/monopoly_ai_colab.ipynb)
+- In Colab, clone the repo, run `uv sync --extra dev`, then use the included cells for tests, replay, tournament runs, and a short PPO smoke run.
+
 ## Notes
 
 - The pure rules engine and tests work without the full RL runtime.
