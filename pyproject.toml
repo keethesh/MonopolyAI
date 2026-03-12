@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "monopoly-ai-reborn"
+version = "0.1.0"
+description = "Headless Monopoly engine and self-play training stack."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "torch>=2.2",
+    "pettingzoo>=1.24",
+    "gymnasium>=0.29",
+    "tianshou>=0.5.1",
+    "tensorboard>=2.16",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+train-selfplay = "monopoly_ai.cli.train_selfplay:main"
+eval-tournament = "monopoly_ai.cli.eval_tournament:main"
+replay-game = "monopoly_ai.cli.replay_game:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
